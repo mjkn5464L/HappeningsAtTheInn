@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Happenings at the Inn</title>
+  </head>
+  <body style="font-family: Georgia, serif; color: #333333; background-color: #fdfcf9; margin: 0; padding: 0;">
+    <table width="100%" border="0" cellspacing="0" cellpadding="20">
+      <tr>
+        <td align="center">
+          <table width="600" border="0" cellspacing="0" cellpadding="0" style="background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <!-- Header -->
+            <tr>
+              <td style="background-color: #2c3e34; color: #ffffff; text-align: center; padding: 30px;">
+                <h1 style="margin: 0; font-size: 28px; font-weight: normal;">Happenings at the Inn</h1>
+                <p style="margin: 5px 0 0 0; font-style: italic;">“Adopt the pace of nature: her secret is patience.” – Emerson</p>
+              </td>
+            </tr>
+
+            <!-- Story Section -->
+            <tr>
+              <td style="padding: 30px; line-height: 1.6;">
+                <h2 style="margin-top: 0; font-size: 22px; color: #2c3e34;">A Change in Season</h2>
+                <p>
+                  As summer begins to give way to autumn along the Snake River, we were visited by a mama moose and her calf, quietly feasting on the apples from our tree just beyond the lodge. Guests watched in awe from the porch—an intimate reminder that the rhythms of the wild still flow right alongside us here at the Inn.
+                </p>
+                <p>
+                  Much like the seasons, the Inn is always evolving. With fall approaching, we’re opening new doors to share more of this place we love with you—even when you’re far from our log cabin lodge.
+                </p>
+              </td>
+            </tr>
+
+            <!-- Blue Heron Finds Section -->
+            <tr>
+              <td style="padding: 30px; background-color: #f7f4ef; line-height: 1.6;">
+                <h2 style="margin-top: 0; font-size: 22px; color: #2c3e34;">Blue Heron Finds</h2>
+                <p>
+                  We’re delighted to introduce <strong>Blue Heron Finds</strong>—a small collection of treasures inspired by our home and crafted by Idaho’s own artisans. These are more than souvenirs; they’re pieces of the quiet, enduring spirit of this land.
+                </p>
+                <ul style="padding-left: 20px;">
+                  <li>Hand-thrown pottery from local makers</li>
+                  <li>Small-batch jams and honeys from the valley</li>
+                  <li>Artisan candles and woodwork reflecting the Tetons</li>
+                </ul>
+                <p style="margin: 20px 0;">
+                  <a href="https://YOURSHOPIFYURL.com" style="background-color: #2c3e34; color: #ffffff; text-decoration: none; padding: 12px 20px; border-radius: 5px; font-size: 16px;">Explore the Collection</a>
+                </p>
+              </td>
+            </tr>
+
+            <!-- Closing Note -->
+            <tr>
+              <td style="padding: 30px; line-height: 1.6; text-align: center; font-style: italic; color: #555555;">
+                <p>
+                  “Live in each season as it passes; breathe the air, drink the drink, taste the fruit, and resign yourself to the influence of the earth.” – Thoreau
+                </p>
+                <p>
+                  Thank you for being part of the Blue Heron Inn family. We look forward to welcoming you back, whether by the fire, on the river, or through the treasures we now share beyond our walls.
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td style="background-color: #2c3e34; color: #ffffff; text-align: center; padding: 20px; font-size: 14px;">
+                Blue Heron Inn · Rigby, Idaho · <a href="https://idahoblueheron.com" style="color: #ffffff; text-decoration: underline;">Visit our website</a><br />
+                <a href="[unsubscribe_link]" style="color: #cccccc; text-decoration: none;">Unsubscribe</a>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
